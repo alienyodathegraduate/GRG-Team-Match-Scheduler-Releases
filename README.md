@@ -55,6 +55,9 @@ Android may require permission for alarms and reminders / exact alarms so schedu
 
 The Scan 10 APK is distributed as received, without rebuilding, modifying, or re-signing it. Its original APK signature is preserved.
 
+- APK SHA-256: 1c39535745594631b811a9c6f3c7be52612209b9b1be3bbce62768757bdaf45a
+- Signing certificate SHA-256: DD:68:E4:D0:7A:4B:A7:DC:A2:6B:D7:94:5E:03:FE:CC:90:CC:98:23:FB:F5:8E:AB:61:97:E4:F3:38:92:51:5E
+
 Android only permits an in-place app update when the installed app and the update are signed with compatible signing certificates. If Android reports a signature conflict, do not uninstall an existing installation unless you are prepared for its local app data to be removed.
 
 ## Disclaimer
